@@ -1,27 +1,27 @@
 {
-  "GameVersion": "1.74",
-  "AssetVersion": "r97_smye2hsci0j2dhmvotor",
+  "GameVersion": "1.75",
+  "AssetVersion": "r98_6z9abqjvqcckof45oe8x",
   "BundleVersion": "zomfchulg8",
-  "AddressablesCatalogUrlRoot": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor",
-  "TableBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/TableBundles/TableCatalog.bytes",
+  "AddressablesCatalogUrlRoot": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x",
+  "TableBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/TableBundles/TableCatalog.bytes",
   "AddressableCatalogs": [
     {
       "Platform": "iOS",
-      "MediaBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/MediaResources/Catalog/MediaCatalog.bytes",
-      "BundlePackingInfoCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/iOS_PatchPack/BundlePackingInfo.bytes",
-      "AddressablesCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/iOS_PatchPack/catalog_iOS.zip"
+      "MediaBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/MediaResources/Catalog/MediaCatalog.bytes",
+      "BundlePackingInfoCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/iOS_PatchPack/BundlePackingInfo.bytes",
+      "AddressablesCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/iOS_PatchPack/catalog_iOS.zip"
     },
     {
       "Platform": "Windows",
-      "MediaBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/MediaResources-Windows/Catalog/MediaCatalog.bytes",
-      "BundlePackingInfoCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/Windows_PatchPack/BundlePackingInfo.bytes",
-      "AddressablesCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/Windows_PatchPack/catalog_StandaloneWindows64.zip"
+      "MediaBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/MediaResources-Windows/Catalog/MediaCatalog.bytes",
+      "BundlePackingInfoCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/Windows_PatchPack/BundlePackingInfo.bytes",
+      "AddressablesCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/Windows_PatchPack/catalog_StandaloneWindows64.zip"
     },
     {
       "Platform": "Android",
-      "MediaBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/MediaResources/Catalog/MediaCatalog.bytes",
-      "BundlePackingInfoCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/Android_PatchPack/BundlePackingInfo.bytes",
-      "AddressablesCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r97_smye2hsci0j2dhmvotor/Android_PatchPack/catalog_Android.zip"
+      "MediaBundleCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/MediaResources/Catalog/MediaCatalog.bytes",
+      "BundlePackingInfoCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/Android_PatchPack/BundlePackingInfo.bytes",
+      "AddressablesCatalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_6z9abqjvqcckof45oe8x/Android_PatchPack/catalog_Android.zip"
     }
   ]
 }
