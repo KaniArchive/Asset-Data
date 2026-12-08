@@ -6,29 +6,41 @@
   "min_build_version": "1.96.482275",
   "min_build_number": "482275",
   "patch": {
-    "patch_version": 1757,
-    "resource_path": "https://ba.dn.nexoncdn.co.kr/1571873795/e70dc216dedb4520/resource-data.json",
+    "patch_version": 1758,
+    "resource_path": "https://ba.dn.nexoncdn.co.kr/1571873795/d0f02fe1b876436a/resource-data.json",
     "bdiff_path": [
       {
-        "1744": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/69d332da0bf6487b/bdiff-data.json"
+        "1757": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/69ecad0dfaf14f3b/bdiff-data.json"
       },
       {
-        "1739": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/db76077d15b74b0b/bdiff-data.json"
+        "1756": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/57eadf87154149fb/bdiff-data.json"
       },
       {
-        "1736": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/25fa73de058041e4/bdiff-data.json"
+        "1755": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/5854bda009b94030/bdiff-data.json"
       },
       {
-        "1735": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/399cccf49acb4a99/bdiff-data.json"
+        "1754": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/1e3a5fe1cfe5409f/bdiff-data.json"
       },
       {
-        "1734": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/97708c76c8b0415a/bdiff-data.json"
+        "1753": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/38ba0e436e894a55/bdiff-data.json"
       },
       {
-        "1732": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/b09b847ef416431b/bdiff-data.json"
+        "1752": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/0aa852341d6e4d76/bdiff-data.json"
       },
       {
-        "1723": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/2b3caf79c4c1480e/bdiff-data.json"
+        "1751": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/d4c93d225d824807/bdiff-data.json"
+      },
+      {
+        "1750": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/212b96e6fd854558/bdiff-data.json"
+      },
+      {
+        "1749": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/05b3210d878746c8/bdiff-data.json"
+      },
+      {
+        "1748": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/9d4cc7d99ecb4910/bdiff-data.json"
+      },
+      {
+        "1747": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/b9fdc0cd40f14b1d/bdiff-data.json"
       }
     ]
   }

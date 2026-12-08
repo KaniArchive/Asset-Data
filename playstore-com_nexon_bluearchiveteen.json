@@ -6,26 +6,17 @@
   "min_build_version": "1.96.484093",
   "min_build_number": "484093",
   "patch": {
-    "patch_version": 1346,
-    "resource_path": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/f9df3cc414ca4a66/resource-data.json",
+    "patch_version": 1359,
+    "resource_path": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/1d720fe662d84f46/resource-data.json",
     "bdiff_path": [
       {
-        "1340": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/f65455c93bc64cb8/bdiff-data.json"
+        "1358": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/9da2ece18d0a4fc3/bdiff-data.json"
       },
       {
-        "1337": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/664224e16e9541d1/bdiff-data.json"
+        "1353": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/3ff76e6d63e94e1d/bdiff-data.json"
       },
       {
-        "1336": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/19e71e7811be480e/bdiff-data.json"
-      },
-      {
-        "1335": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/34a78145369b49fb/bdiff-data.json"
-      },
-      {
-        "1333": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/26659c2f6be3459f/bdiff-data.json"
-      },
-      {
-        "1324": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/9d6985054acb421e/bdiff-data.json"
+        "1351": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchiveteen/nxpatch/7b706fde650047a8/bdiff-data.json"
       }
     ]
   }
