@@ -1,10 +1,10 @@
 {
   "api_version": "v1.1",
   "market_game_id": "com.nexon.bluearchive",
-  "latest_build_version": "1.96.474931",
-  "latest_build_number": "474931",
-  "min_build_version": "1.96.474931",
-  "min_build_number": "474931",
+  "latest_build_version": "1.96.484093",
+  "latest_build_number": "484093",
+  "min_build_version": "1.96.484093",
+  "min_build_number": "484093",
   "patch": {
     "patch_version": 1798,
     "resource_path": "https://ba.dn.nexoncdn.co.kr/com.nexon.bluearchive/a899affe0283438e/resource-data.json",

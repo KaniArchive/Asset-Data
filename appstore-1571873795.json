@@ -1,31 +1,34 @@
 {
   "api_version": "v1.1",
   "market_game_id": "1571873795",
-  "latest_build_version": "1.96.474931",
-  "latest_build_number": "474931",
-  "min_build_version": "1.96.474931",
-  "min_build_number": "474931",
+  "latest_build_version": "1.96.482275",
+  "latest_build_number": "482275",
+  "min_build_version": "1.96.482275",
+  "min_build_number": "482275",
   "patch": {
-    "patch_version": 1744,
-    "resource_path": "https://ba.dn.nexoncdn.co.kr/1571873795/119bf58b49814d38/resource-data.json",
+    "patch_version": 1757,
+    "resource_path": "https://ba.dn.nexoncdn.co.kr/1571873795/e70dc216dedb4520/resource-data.json",
     "bdiff_path": [
       {
-        "1739": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/270cfe00504a499b/bdiff-data.json"
+        "1744": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/69d332da0bf6487b/bdiff-data.json"
       },
       {
-        "1736": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/d22b3019b3c34280/bdiff-data.json"
+        "1739": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/db76077d15b74b0b/bdiff-data.json"
       },
       {
-        "1735": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/6c038fca6d1145c0/bdiff-data.json"
+        "1736": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/25fa73de058041e4/bdiff-data.json"
       },
       {
-        "1734": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/b58da709ce2b42d2/bdiff-data.json"
+        "1735": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/399cccf49acb4a99/bdiff-data.json"
       },
       {
-        "1732": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/28e7764a3cae44a3/bdiff-data.json"
+        "1734": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/97708c76c8b0415a/bdiff-data.json"
       },
       {
-        "1723": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/6c13c4f36714492b/bdiff-data.json"
+        "1732": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/b09b847ef416431b/bdiff-data.json"
+      },
+      {
+        "1723": "https://ba.dn.nexoncdn.co.kr/1571873795/nxpatch/2b3caf79c4c1480e/bdiff-data.json"
       }
     ]
   }
